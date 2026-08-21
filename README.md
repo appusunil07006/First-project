@@ -1,4 +1,5 @@
-# First-project
+# Demo repo
+
 project info
 html
 css
